@@ -1,0 +1,12 @@
+vendor
+node_modules
+npm-debug.log
+yarn-error.log
+.env
+.env.local
+.env.*.backup
+storage/*.key
+/storage/debugbar
+.DS_Store
+docker-compose.yml
+Dockerfile
